@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hey, I'm Sritan Raju Konduru! 👋
+
+
 
 <!--
 **Sritan1/Sritan1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
