@@ -1,8 +1,6 @@
-# Hi, I’m Sritan 👋
+# Hi, I’m Sritan Raju Konduru 👋
 
-**Computer Science @ UIC | Full-Stack Development | Applied Machine Learning**
-
-I’m Sritan Raju Konduru, a Computer Science undergraduate at the University of Illinois Chicago, expecting to graduate in May 2028. I’m interested in software engineering and applied machine learning, and I enjoy building tools that solve practical problems and address real-world needs. Outside of coursework, I continue developing my technical skills through personal projects and exploring new areas of computer science. I’m looking forward to bringing that curiosity to a team where I can contribute and grow as a developer.
+I’m a Computer Science undergraduate at the University of Illinois Chicago, expecting to graduate in May 2028. I’m interested in software engineering and applied machine learning, and I enjoy building tools that solve practical problems and address real-world needs. Outside of coursework, I continue developing my technical skills through personal projects and exploring new areas of computer science. I’m looking forward to bringing that curiosity to a team where I can contribute and grow as a developer.
 
 - 🛠️ I build applications that bring together software development, data, and algorithms.
 - 🔍 I’m exploring machine learning, information retrieval, and backend development.
